@@ -1,0 +1,12 @@
+# Run the project
+
+1. Download the M5 Forecasting Accuracy dataset from Kaggle:
+   https://www.kaggle.com/competitions/m5-forecasting-accuracy/data
+2. Extract the dataset ZIP.
+3. Extract this project ZIP.
+4. Start Jupyter from the extracted `Retail_Demand_Forecasting_Student_Capstone` project folder.
+5. Open `notebooks/Retail_Demand_Forecasting_and_ML.ipynb`.
+6. Change only `DATA_FOLDER` in the first code cell to the folder containing the M5 CSV files.
+7. Run the notebook from top to bottom.
+8. Import the resulting CSVs from `outputs/tables/` into Power BI Desktop.
+9. Follow `powerbi/Power_BI_Dashboard_Guide.md`.
